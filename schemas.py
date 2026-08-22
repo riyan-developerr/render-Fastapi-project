@@ -9,3 +9,10 @@ class BlogResponse(BaseModel):
     title:str
     content:str
     
+class UserResponse(BaseModel):
+    id:int
+    username:str
+    
+class UserInput(BaseModel):
+    username:str
+    password:str
